@@ -1,0 +1,2 @@
+# This project is now a Node.js app.
+# Use package.json and npm install instead of Python requirements.
